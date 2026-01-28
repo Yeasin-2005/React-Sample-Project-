@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "tailwindcss";
+
+p{
+  color: #676767;
+}
+h1,h2,h4,h5,h6{
+  color: #313131;
+}
+.footercol ul li{
+  padding-top: 24px;
+}
+
+
+.man{
+  background-image: url("../src/assets/man.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 130px;
+  /* margin-bottom: 130px; */
+  
+  
+}
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm:540px ;
+  --breakpoint-md:720px ;
+  --breakpoint-lg:960px ;
+  --breakpoint-xl:1170px ;
+  --breakpoint-xxl:1320px ;
+  --color-primary:#89D32A;
+  --color-text:#676767;
+  --font-open:"Open Sans", sans-serif
+}
+ @layer utilities{
+  .container{
+    margin: auto;
+  }
+ }
